@@ -1,7 +1,7 @@
 
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ruskaromas&color=000000&style=flat-square&title=gunshots&label=gunshots" alt="gunshots" />
+  <img src="https://komarev.com/ghpvc/?username=winebullets&color=000000&style=flat-square&title=gunshots&label=gunshots" alt="gunshots" />
 </p>
 
 
