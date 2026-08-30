@@ -6,11 +6,11 @@
 
 
 <p align="center">
-<a href="https://github.com/pt-players">top players</a>
+featured in <a href="https://github.com/pt-players">top players</a>
 </p>
 
 <p align ="center">
-side note: interact with care, ive been down in the dumps as my mental state is worsening lately
+currently in a depressive episode 
 </p>
 
 
