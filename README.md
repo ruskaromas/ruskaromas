@@ -10,11 +10,8 @@
 </p>
 
 <p align ="center">
-not interested in getting closer to anyone else
+side note: interact with care, ive been down in the dumps as my mental state is worsening lately
 </p>
 
 
 
-<p align ="center">
-although, you may interact freely as you wish
-</p>
