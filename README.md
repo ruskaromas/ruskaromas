@@ -6,7 +6,7 @@
 
 
 <p align="center">
-featured in <a href="https://github.com/pt-players">top players</a>
+<a href="https://github.com/pt-players">top players</a>
 </p>
 
 <p align ="center">
