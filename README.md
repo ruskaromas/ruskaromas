@@ -9,35 +9,11 @@
 <a href="https://github.com/pt-players">top players</a>
 </p>
 
-
-<p align="center">
-  -
-</p>
-
-<p align="center">
-med student and a soldier-in-training irl
-</p>
-
-<p align="center">
--
-</p>
-
-<p align="center">
-c+h freely
-</p>
-
-<p align="center">
--
-</p>
-
-
-<p align="center">
+<p align ="center">
 not interested in getting closer to anyone else
 </p>
 
-<p align="center">
--
-</p>
+
 
 <p align ="center">
 although, you may interact freely as you wish
