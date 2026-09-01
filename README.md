@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-currently in a depressive episode 
+defense force graduate and medical student
 </p>
 
 
