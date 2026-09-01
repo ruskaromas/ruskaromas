@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-defense force graduate and medical student
+army private (i joined a year ago) and a medical student
 </p>
 
 
