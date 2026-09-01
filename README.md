@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-army private (i joined a year ago) and a medical student
+army private (i joined a year ago) and a medical student irl
 </p>
 
 
