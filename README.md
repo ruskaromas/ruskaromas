@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-army private (i joined a year ago) and a medical student irl
+i wish to hit 1k followers someday... follow me? perchance? i beg
 </p>
 
 
