@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-i wish to hit 1k followers someday... follow me? perchance? i beg
+euro-latino + asian 
 </p>
 
 
