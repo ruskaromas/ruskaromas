@@ -10,7 +10,7 @@
 </p>
 
 <p align ="center">
-euro-latino + asian 
+patrick jane hvykin
 </p>
 
 
