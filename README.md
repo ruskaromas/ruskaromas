@@ -19,8 +19,7 @@
 </p>
 
 <p align ="center">
-mentalist 
-/'men-to-list / noun
+mentalist‎ ‎ ‎ /‎ ‎ ‎'men-to-list’ ‎ ‎ ‎/ ‎ ‎ ‎noun
 </p>
 
 
