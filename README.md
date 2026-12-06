@@ -23,5 +23,5 @@ patrick jane hvykin
 </p>
 
 <p align="center">
-and also, i’m the tempests’ (ponytown) <a href="https://github.com/THE-TEMPIST">patrick jane</a> apparently…
+<a href="https://github.com/THE-TEMPIST">the tempests’</a> patrick jane
 </p>
